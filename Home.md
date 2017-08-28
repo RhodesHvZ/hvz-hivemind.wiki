@@ -1,3 +1,3 @@
-Welcome to the hvz-hivemind wiki!
+## Welcome to the hvz-hivemind wiki!
 
-Messages
+[Messages Index](https://github.com/RhodesHvZ/hvz-hivemind/wiki/Message-Specifications-Index)
